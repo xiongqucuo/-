@@ -1,0 +1,77 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 微软雅黑, Arial, sans-serif;
+        }
+        .welcome-container {
+            width: 100%;
+            min-height: 100vh;
+            background-image:url(img/大首页背景图.png);
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            width: 300px;  
+            height: 300px;
+            border-radius: 50%; 
+            background-color: rgba(219, 147, 147, 0.6); 
+            backdrop-filter: blur(8px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 18px;
+           
+            animation: float 3s ease-in-out infinite;
+            transition: all 0.3s ease;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .title {
+            font-size: 20px;
+            color: #663a42;
+            margin-bottom: 12px;
+        }
+        .desc {
+            font-size: 13px;
+            color: #8a7092;
+            margin-bottom: 20px;
+        }
+        .enter-btn {
+            padding: 10px 30px;
+            background-color: #d49fa0;
+            color: #251332;
+            border: none;
+            border-radius: 20px; 
+            font-size: 14px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .enter-btn:hover {
+            background-color: #a15050;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(196, 113, 205, 0.2);
+        }
+        .enter-btn:active {
+            transform: translateY(0);
+        }

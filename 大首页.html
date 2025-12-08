@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>许我耀眼剧情了解</title>
+     <link rel="icon" type="img/apple-touch-icon小首页.png"href="img/apple-touch-icon小首页.png">
+    <link rel="stylesheet" href="大首页.css">
+</head>
+<body >
+    
+    <div class="welcome-container">
+        <div class="card">
+            <h2 class="title">好女人得到名声</h2>
+            <h2 class="title">坏女人得到一切</h2>
+            <button class="enter-btn" onclick="window.location.href='许我耀眼/index.html'">进入🖤剧情</button>
+        </div>
+    </div>
+    <audio id="bg-music" src="许妍姐.mp3" loop preload="auto" hidden>
+<script>
+  const audio=document.getElementById('bg-music');
+
+  window.addEventListener('DOMContentLoaded', () => {
+    audio.muted=true;
+    audio.play().catch(err => {
+      console.log('自动播放被拦截，等待用户交互');
+    });
+  });
+  document.body.addEventListener('click', () => {
+    audio.muted=false;
+    audio.play().catch(err => console.log('播放失败', err));
+  }, { once: true }); 
+</script>
+</body>
+
+</html>
